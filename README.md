@@ -1,8 +1,5 @@
 # 30 Days of RAG (Tutorial Series) — 🏆 COMPLETE 🏆
 
-**Author:** Hassan Khan  
-**Email:** `hassanaiengineer@gmail.com`  
-**LinkedIn:** [Hassan Khan on LinkedIn](https://www.linkedin.com/in/hassan-khan-4961b722b/)  
 **Series Status:** Complete (30/30 Days Shipped) 🎉
 
 This repository is a **comprehensive, hands-on 30-day RAG series**. It contains 30 independent, self-contained projects (FastAPI APIs + Streamlit dashboards) covering retrieval patterns, agentic routing, hybrid search, knowledge graphs, local LLM deployment, multimodal (vision) RAG, and production diagnostics.
